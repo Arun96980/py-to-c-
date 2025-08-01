@@ -1,0 +1,17 @@
+{
+  "name": "docker-bridge-server",
+  "version": "1.0.0",
+  "description": "A local server to bridge the web UI with the Docker SDK.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dockerode": "^4.0.2",
+    "express": "^4.19.2"
+  }
+}
